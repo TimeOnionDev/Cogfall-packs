@@ -25,3 +25,6 @@ All rights reserved by the owner of this repository.
 
 ## foes.json
 The 8 foes and 6 bosses of the widget. `t` is the art as squeezed JSON, `d` its letters: undo them from last to first, then turn each ` back into ". Raise `v` with each change. relics.json and foes.json together stay under 58 KB.
+
+## world.json (used from widget version 10 on)
+All relics, foes, bosses and districts in 1 squeezed file. `d` holds the letters (each stands for the text after it), `t` the art. Raise `v` with each change, add only at the END of each list, keep it under 55 KB. relics.json and foes.json stay for older versions.
