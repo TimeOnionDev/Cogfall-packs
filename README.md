@@ -4,15 +4,21 @@ Art and game data that the Cogfall Home Screen widget loads. Everything here is 
 
 | File | What it holds |
 |---|---|
-| `packs/test-1.json` | The first test: 1 relic, the Anchor Maul |
+| `packs/relics.json` | Every relic in the game: `relics` is weapons, helms, armours, back-rigs, in that order |
+| `packs/test-1.json` | The first test. Only the small test widget uses it |
 
-A relic is a list of layers, drawn from back to front, with its grip at 0,0 and pointing up:
+## Rules for changes
 
-- `["P", path, fill, line, width]` a shape, as an SVG path
-- `["D", x, y, r, metal]` a disc
-- `["W", x, y, r, color, strength]` a glow
-- `["R", [[x, y], ...]]` rivets
+- **Only ever add relics to the end of a slot, and add 1 to all 4 slots together.** Saves remember a relic by its place, so moving or removing one breaks them.
+- Raise `v` with each change.
+- The file must stay under 40 KB, because the phone keeps a copy beside the save.
 
-A fill is a color, or `[metal, x0, y0, x1, y1]`. Metals: `m` the relic's own (its finish recasts it), `b` brass, `c` copper, `s` steel.
+## A relic
+
+`n` name, `t` what it does in words, `f` what it does in numbers, `e` a weapon's element (0 Crush, 1 Edge, 2 Arc), `b` an armour's metal for the limbs, `i` its size and place on a tile, `l` its layers from back to front.
+
+Layers: `P` path, `L` limb, `D` disc, `G` gear, `W` glow, `R` rivets, `A` ring, `S` and `Z` start and end a scale. A small letter shows only from Rare on.
+
+Colors: a hex value, `@g` the rarity, `@e#hex` the rarity or this for Rusty, `@M3` a metal, `@O3` a metal that the finish recasts, `@X3` one from `pal` that the finish recasts.
 
 All rights reserved by the owner of this repository.
