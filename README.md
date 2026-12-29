@@ -22,3 +22,6 @@ Layers: `P` path, `L` limb, `D` disc, `G` gear, `W` glow, `R` rivets, `A` ring, 
 Colors: a hex value, `@g` the rarity, `@e#hex` the rarity or this for Rusty, `@M3` a metal, `@O3` a metal that the finish recasts, `@X3` one from `pal` that the finish recasts.
 
 All rights reserved by the owner of this repository.
+
+## foes.json
+The 8 foes and 6 bosses of the widget. `t` is the art as squeezed JSON, `d` its letters: undo them from last to first, then turn each ` back into ". Raise `v` with each change. relics.json and foes.json together stay under 58 KB.
